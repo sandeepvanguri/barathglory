@@ -1,0 +1,13 @@
+:root {
+  --navy: #101d3c;
+  --navy-2: #0a132a;
+  --ink: #1e2632;
+  --sand: #f2e9db;
+  --paper: #fbf6ed;
+  --gold: #d9a349;
+  --rust: #a2472c;
+  --line: rgba(28, 36, 48, 0.17);
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'DM Sans', Arial, sans-serif;
+  --mono: 'DM Mono', monospace;
+}

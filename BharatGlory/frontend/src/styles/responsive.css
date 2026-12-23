@@ -1,0 +1,274 @@
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-visual,
+  .hero-content,
+  .hero-note {
+    transform: none !important;
+  }
+}
+
+@media (max-width: 800px) {
+  .site-header {
+    height: 76px;
+    padding: 17px 22px;
+    grid-template-columns: 1fr auto;
+  }
+
+  .header-cta {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+    z-index: 3;
+    width: 37px;
+    height: 30px;
+    background: transparent;
+    border: 0;
+    padding: 5px;
+    cursor: pointer;
+  }
+
+  .menu-toggle span:not(.sr-only) {
+    display: block;
+    width: 23px;
+    margin: 5px 0;
+    border-top: 1px solid #fff;
+  }
+
+  .primary-nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    padding: 89px 22px 26px;
+    background: var(--navy);
+    flex-direction: column;
+    gap: 19px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .primary-nav.open {
+    display: flex;
+  }
+
+  .hero {
+    min-height: 700px;
+    height: 100svh;
+  }
+
+  .hero-visual {
+    inset: 0;
+    background-position: 62% center;
+  }
+
+  .hero-wash {
+    background:
+      linear-gradient(90deg, rgba(5, 15, 36, 0.87), rgba(5, 16, 39, 0.44)),
+      linear-gradient(0deg, rgba(4, 13, 28, 0.8), transparent 45%);
+  }
+
+  .hero-content {
+    padding: 145px 24px 50px;
+  }
+
+  .hero-intro {
+    font-size: 14px;
+    max-width: 355px;
+  }
+
+  .hero-note {
+    right: 22px;
+    bottom: 53px;
+    width: 184px;
+    padding: 14px;
+  }
+
+  .hero-location,
+  .sun-disc {
+    display: none;
+  }
+
+  .scroll-cue {
+    left: 24px;
+    bottom: 25px;
+  }
+
+  .section {
+    padding: 78px 24px;
+  }
+
+  .intro-layout {
+    display: block;
+    margin-top: 32px;
+  }
+
+  .intro-copy {
+    margin-top: 28px;
+  }
+
+  .service-strip {
+    margin-top: 54px;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .service-strip > div {
+    padding: 18px 12px 18px 0;
+  }
+
+  .service-strip > div:nth-child(even) {
+    padding-left: 12px;
+    border-left: 1px solid var(--line);
+  }
+
+  .service-strip > div:nth-child(n + 3) {
+    border-top: 1px solid var(--line);
+  }
+
+  .service-strip strong {
+    margin-top: 30px;
+    font-size: 21px;
+  }
+
+  .ritual {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    padding-bottom: 75px;
+  }
+
+  .ritual-image {
+    width: 100%;
+  }
+
+  .ritual-image img {
+    height: 435px;
+  }
+
+  .ritual-number {
+    font-size: 270px;
+  }
+
+  .places-heading {
+    margin: 34px 0 42px;
+  }
+
+  .place-row {
+    grid-template-columns: 28px 1fr 22px;
+    gap: 14px;
+    padding: 22px 0;
+  }
+
+  .place-row .place-tag {
+    display: none;
+  }
+
+  .place-row p {
+    font-size: 12px;
+  }
+
+  .sarnath-feature {
+    margin-top: 53px;
+    min-height: 470px;
+    display: block;
+  }
+
+  .sarnath-feature::after {
+    background: linear-gradient(0deg, rgba(6, 15, 34, 0.96), rgba(6, 15, 34, 0.08) 75%);
+  }
+
+  .sarnath-feature > div {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 28px;
+  }
+
+  .sarnath-feature h3 {
+    font-size: 54px;
+  }
+
+  .journeys-header {
+    display: block;
+  }
+
+  .journeys-header > p {
+    margin-top: 24px;
+  }
+
+  .journey-grid {
+    grid-template-columns: 1fr;
+    margin-top: 45px;
+  }
+
+  .journey-card {
+    min-height: 330px;
+  }
+
+  .journey-card + .journey-card {
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .enquire {
+    grid-template-columns: 1fr;
+  }
+
+  .enquire-side,
+  .enquiry-form {
+    padding: 75px 24px;
+  }
+
+  .site-footer {
+    grid-template-columns: 1fr;
+    gap: 19px;
+    padding: 31px 24px;
+  }
+
+  .site-footer > div {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 390px) {
+  h1 {
+    font-size: 57px;
+  }
+
+  .hero-actions {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .hero-note {
+    display: none;
+  }
+
+  .hero-intro {
+    margin: 22px 0;
+  }
+
+  .service-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .service-strip > div,
+  .service-strip > div:nth-child(even) {
+    padding: 18px 0;
+    border-left: 0;
+  }
+
+  .service-strip > div + div {
+    border-top: 1px solid var(--line);
+  }
+
+  .split-input {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

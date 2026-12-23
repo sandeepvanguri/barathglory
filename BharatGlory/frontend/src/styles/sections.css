@@ -1,0 +1,680 @@
+/* Hero */
+.hero {
+  height: min(880px, 100vh);
+  min-height: 720px;
+  position: relative;
+  color: #fff;
+  overflow: hidden;
+  background: var(--navy-2);
+  isolation: isolate;
+}
+
+.hero-visual {
+  position: absolute;
+  inset: -3%;
+  z-index: -3;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  transform: scale(1.04);
+  will-change: transform;
+}
+
+.hero-wash {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    linear-gradient(90deg, rgba(5, 15, 36, 0.91), rgba(5, 16, 39, 0.61) 41%, rgba(6, 17, 39, 0.14) 75%),
+    linear-gradient(0deg, rgba(4, 13, 28, 0.86), transparent 39%);
+}
+
+.hero-grid {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 7vw 7vw;
+  mask-image: linear-gradient(90deg, #000, transparent 65%);
+  opacity: 0.43;
+}
+
+.sun-disc {
+  position: absolute;
+  right: 26%;
+  top: 21%;
+  height: 176px;
+  width: 176px;
+  border: 1px solid rgba(220, 163, 73, 0.56);
+  border-radius: 50%;
+  opacity: 0.75;
+  box-shadow: 0 0 0 24px rgba(215, 156, 67, 0.06);
+}
+
+.hero-content {
+  padding: clamp(164px, 24vh, 240px) 8vw 80px;
+  max-width: 755px;
+  will-change: transform;
+}
+
+.hero-intro {
+  max-width: 470px;
+  margin: 28px 0;
+  color: #e4e8f0;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.hero-note {
+  position: absolute;
+  z-index: 1;
+  right: 8vw;
+  bottom: 13vh;
+  width: 219px;
+  padding: 19px 20px 17px;
+  color: var(--ink);
+  background: rgba(249, 243, 231, 0.92);
+  border-left: 2px solid var(--gold);
+  box-shadow: 18px 20px 65px rgba(0, 0, 0, 0.27);
+  transform: rotate(-3deg);
+  will-change: transform;
+}
+
+.note-symbol {
+  font-size: 20px;
+  color: var(--rust);
+}
+
+.hero-note p {
+  margin: 8px 0 3px;
+  color: #6c6870;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.hero-note strong {
+  display: block;
+  font: 600 22px var(--serif);
+}
+
+.hero-note small {
+  display: block;
+  margin-top: 13px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font: 9px var(--mono);
+  letter-spacing: 0.05em;
+}
+
+.hero-location {
+  position: absolute;
+  right: 8vw;
+  top: 114px;
+  font: 9px var(--mono);
+  letter-spacing: 0.1em;
+}
+
+.hero-location span {
+  display: inline-block;
+  width: 26px;
+  border-top: 1px solid var(--gold);
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.scroll-cue {
+  position: absolute;
+  bottom: 31px;
+  left: 8vw;
+  color: #fff;
+  text-decoration: none;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font: 10px var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+
+.scroll-cue i {
+  display: block;
+  width: 48px;
+  border-top: 1px solid var(--gold);
+}
+
+/* Experience / Intro */
+.intro {
+  background: var(--paper);
+}
+
+.intro-layout {
+  display: grid;
+  grid-template-columns: 1.3fr 0.6fr;
+  gap: 9%;
+  align-items: end;
+  margin-top: 48px;
+}
+
+.intro h2,
+.places h2,
+.journeys h2 {
+  font-size: clamp(50px, 6vw, 94px);
+}
+
+.intro-copy {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.intro-copy p {
+  margin: 0 0 27px;
+}
+
+.service-strip {
+  margin-top: 90px;
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.service-strip > div {
+  padding: 23px 20px 0 0;
+}
+
+.service-strip > div + div {
+  padding-left: 20px;
+  border-left: 1px solid var(--line);
+}
+
+.service-strip span,
+.card-index {
+  color: var(--rust);
+  font: 10px var(--mono);
+  letter-spacing: 0.12em;
+}
+
+.service-strip strong {
+  display: block;
+  margin-top: 52px;
+  font: 500 24px var(--serif);
+  letter-spacing: -0.04em;
+}
+
+.service-strip p {
+  font-size: 11px;
+  line-height: 1.55;
+  color: #5d5b58;
+  max-width: 170px;
+}
+
+/* Ritual */
+.ritual {
+  position: relative;
+  display: grid;
+  grid-template-columns: 0.88fr 1.12fr;
+  gap: 8vw;
+  min-height: 700px;
+  background: var(--navy);
+  color: #fff;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.ritual-copy {
+  align-self: center;
+  max-width: 430px;
+  z-index: 1;
+}
+
+.ritual h2 {
+  font-size: clamp(57px, 6vw, 90px);
+}
+
+.ritual-copy > p:not(.kicker) {
+  margin: 29px 0;
+  color: #d5dce8;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.ritual-image {
+  margin: 0;
+  position: relative;
+  z-index: 1;
+  align-self: center;
+}
+
+.ritual-image::before {
+  content: '';
+  position: absolute;
+  inset: -16px 16px 16px -16px;
+  border: 1px solid rgba(216, 163, 73, 0.6);
+  z-index: -1;
+}
+
+.ritual-image img {
+  width: 100%;
+  height: 560px;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.ritual-image figcaption {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  padding: 11px 14px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 9px var(--mono);
+  letter-spacing: 0.06em;
+}
+
+.ritual-number {
+  position: absolute;
+  right: -0.06em;
+  bottom: -0.23em;
+  z-index: 0;
+  color: rgba(219, 169, 86, 0.12);
+  font: 370px/1 var(--serif);
+}
+
+/* Sacred Places */
+.places {
+  background: #e9dcc6;
+}
+
+.places-heading {
+  margin: 48px 0 64px;
+}
+
+.place-ledger {
+  border-top: 1px solid var(--line);
+}
+
+.place-row {
+  display: grid;
+  grid-template-columns: 70px minmax(220px, 1.5fr) 135px 25px;
+  gap: 24px;
+  align-items: center;
+  padding: 25px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.place-row h3 {
+  font-size: clamp(28px, 3.4vw, 51px);
+}
+
+.place-row p {
+  margin: 8px 0 0;
+  max-width: 560px;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.place-no {
+  font: 12px var(--mono);
+  color: var(--rust);
+}
+
+.place-tag {
+  font: 10px var(--mono);
+  color: #635e55;
+}
+
+.place-row > a {
+  color: var(--rust);
+  font-size: 22px;
+  text-decoration: none;
+}
+
+.sarnath-feature {
+  position: relative;
+  margin-top: 80px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.7fr;
+  min-height: 400px;
+  background: var(--navy);
+  color: #fff;
+  overflow: hidden;
+}
+
+.sarnath-feature img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.63;
+}
+
+.sarnath-feature::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(6, 15, 34, 0.13), rgba(6, 15, 34, 0.91) 70%);
+}
+
+.sarnath-feature > div {
+  grid-column: 2;
+  z-index: 1;
+  align-self: center;
+  padding: 52px;
+}
+
+.sarnath-feature h3 {
+  font-size: 67px;
+}
+
+.sarnath-feature p:not(.kicker) {
+  font-size: 13px;
+  line-height: 1.75;
+  color: #dee6f0;
+}
+
+.sarnath-feature span {
+  font: 10px var(--mono);
+  color: #f0d19c;
+}
+
+/* Signature Journeys */
+.journeys {
+  background: var(--paper);
+}
+
+.journeys-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 50px;
+}
+
+.journeys-header > p {
+  max-width: 340px;
+  margin: 0 0 8px;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.journey-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 1fr;
+  gap: 0;
+  margin-top: 66px;
+  border: 1px solid var(--line);
+}
+
+.journey-card {
+  position: relative;
+  min-height: 410px;
+  padding: 27px;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  color: #fff;
+  background: var(--navy);
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.journey-card + .journey-card {
+  border-left: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.journey-card-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.journey-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(0deg, rgba(5, 14, 32, 0.92), rgba(5, 14, 32, 0.05) 78%);
+}
+
+.journey-card h3 {
+  font-size: clamp(35px, 3.6vw, 55px);
+  margin-top: 70px;
+}
+
+.journey-card p {
+  font-size: 12px;
+  line-height: 1.65;
+  max-width: 280px;
+  color: #e4e9f0;
+}
+
+.journey-card a {
+  margin-top: 16px;
+  width: max-content;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 5px;
+}
+
+.journey-card a span {
+  color: var(--gold);
+  font-size: 15px;
+  margin-left: 5px;
+}
+
+.journey-note {
+  margin: 17px 0 0;
+  color: #6f6a61;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+/* Contact / Enquire */
+.enquire {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #263a55;
+  color: #fff;
+}
+
+.enquire-side {
+  padding: 104px clamp(24px, 8vw, 128px);
+  background: var(--navy);
+}
+
+.enquire h2 {
+  font-size: clamp(52px, 5.6vw, 85px);
+}
+
+.enquire-side > p:not(.kicker) {
+  max-width: 380px;
+  color: #d1d9e5;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 31px 0;
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.contact-list a {
+  width: max-content;
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+  padding-bottom: 4px;
+  font-size: 12px;
+}
+
+.contact-list a:hover {
+  border-color: var(--gold);
+  color: #eed2a3;
+}
+
+.contact-meta {
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font: 10px/1.6 var(--mono);
+  letter-spacing: 0.08em;
+  color: #a9b5c9;
+}
+
+.enquiry-form {
+  padding: 86px clamp(24px, 7vw, 104px);
+  align-self: center;
+}
+
+.form-row {
+  margin-bottom: 25px;
+}
+
+.form-row label {
+  display: block;
+  margin-bottom: 8px;
+  font: 10px var(--mono);
+  letter-spacing: 0.08em;
+  color: #e6c489;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+  background: transparent;
+  color: #fff;
+  padding: 9px 0;
+  font: 14px var(--sans);
+  outline: none;
+}
+
+.form-row input::placeholder,
+.form-row textarea::placeholder {
+  color: rgba(255, 255, 255, 0.42);
+}
+
+.form-row select {
+  color: #fff;
+}
+
+.form-row select option {
+  color: var(--ink);
+}
+
+.form-row input:focus,
+.form-row select:focus,
+.form-row textarea:focus {
+  border-color: var(--gold);
+}
+
+.form-row input[aria-invalid='true'],
+.form-row select[aria-invalid='true'],
+.form-row textarea[aria-invalid='true'] {
+  border-color: #f4a38f;
+}
+
+.form-row textarea {
+  resize: vertical;
+}
+
+.split-input {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.field-error {
+  display: block;
+  margin-top: 6px;
+  font-size: 11px;
+  color: #ffb8a7;
+}
+
+.honeypot-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.form-status {
+  min-height: 21px;
+  margin: 14px 0 0;
+  color: #f1d49e;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.form-status.error {
+  color: #ffb8a7;
+}
+
+.form-status-detail {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  font-size: 11px;
+  color: #d7dfec;
+}
+
+.form-status-ref {
+  padding: 3px 8px;
+  border: 1px solid rgba(217, 163, 73, 0.5);
+  color: #f1d49e;
+  font: 10px var(--mono);
+  letter-spacing: 0.08em;
+}
+
+.form-status-link {
+  color: #f1d49e;
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 2px;
+}
+
+.selected-topic {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+  padding: 7px 12px;
+  border: 1px solid rgba(217, 163, 73, 0.45);
+  font: 10px var(--mono);
+  letter-spacing: 0.06em;
+  color: #f1d49e;
+}
+
+.selected-topic button {
+  background: transparent;
+  border: 0;
+  color: #fff;
+  cursor: pointer;
+  font: 12px var(--mono);
+  padding: 0 2px;
+  line-height: 1;
+}
