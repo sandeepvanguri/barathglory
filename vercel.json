@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm --prefix BharatGlory/frontend install",
+  "buildCommand": "npm --prefix BharatGlory/frontend run build",
+  "outputDirectory": "BharatGlory/frontend/dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
