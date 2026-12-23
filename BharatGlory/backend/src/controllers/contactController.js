@@ -32,7 +32,9 @@ export function createContactController({ config, enquiryStore }) {
           email: config.contactEmail,
           phone: config.contactPhone,
           phoneHref: config.contactPhoneHref,
+          phones: config.contactPhones,
           location: 'Varanasi · Ayodhya · Prayagraj',
+          departureCity: 'Round trip from Hyderabad',
           coordinates: '25.3176° N, 82.9739° E',
         },
       })

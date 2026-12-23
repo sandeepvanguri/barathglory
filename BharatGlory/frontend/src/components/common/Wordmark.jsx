@@ -1,13 +1,12 @@
-export function Wordmark({ href = '#top', brand }) {
+export function Wordmark({ href = '#home', brand }) {
   return (
     <a className="wordmark" href={href} aria-label={brand.ariaLabel}>
-      <span className="mark" aria-hidden="true">
+      <span className="wordmark-mark" aria-hidden="true">
         {brand.mark}
       </span>
-      <span>
-        {brand.line1}
-        <br />
-        {brand.line2}
+      <span className="wordmark-text">
+        <span className="wordmark-title">{brand.name}</span>
+        <span className="wordmark-sub">{brand.subline}</span>
       </span>
     </a>
   )

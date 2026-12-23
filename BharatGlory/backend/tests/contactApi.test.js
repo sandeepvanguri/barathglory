@@ -61,6 +61,8 @@ describe('BharatGlory Contact API', () => {
     assert.equal(body.success, true)
     assert.equal(body.contact.email, 'eshankmishra8@gmail.com')
     assert.equal(body.contact.phone, '+91 99898 35981')
+    assert.equal(body.contact.phones.length, 3)
+    assert.equal(body.contact.departureCity, 'Round trip from Hyderabad')
   })
 
   it('validates and persists a contact enquiry', async () => {
@@ -70,7 +72,7 @@ describe('BharatGlory Contact API', () => {
       body: JSON.stringify({
         name: 'Aarav Sharma',
         email: 'aarav@example.com',
-        phone: '+91 98765 43210',
+        phone: '+91 XXX-XXX-XXXX',
         month: 'October',
         group: '3–5 travellers',
         journeyType: 'River & ritual',

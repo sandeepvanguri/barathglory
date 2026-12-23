@@ -55,7 +55,7 @@ npm run dev
 ```
 
 - Frontend: `http://localhost:3000`
-- Backend API: `http://127.0.0.1:3000`
+- Backend API: `http://127.0.0.1:5000`
 
 Press `Ctrl+C` to stop both servers.
 

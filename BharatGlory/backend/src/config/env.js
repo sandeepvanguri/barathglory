@@ -63,6 +63,11 @@ export const config = {
   contactEmail: process.env.CONTACT_EMAIL || 'eshankmishra8@gmail.com',
   contactPhone: process.env.CONTACT_PHONE || '+91 99898 35981',
   contactPhoneHref: process.env.CONTACT_PHONE_HREF || '+919989835981',
+  contactPhones: [
+    { display: '+91 99898 35981', href: '+919989835981' },
+    { display: '+91 70132 84847', href: '+917013284847' },
+    { display: '+91 76800 44380', href: '+917680044380' },
+  ],
   rateLimitWindowMs: parseInteger(process.env.RATE_LIMIT_WINDOW_MS, 15 * 60 * 1000),
   rateLimitMax: parseInteger(process.env.RATE_LIMIT_MAX, 20),
   maxBodyBytes: 32 * 1024,

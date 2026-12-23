@@ -1,13 +1,32 @@
 :root {
-  --navy: #101d3c;
-  --navy-2: #0a132a;
-  --ink: #1e2632;
-  --sand: #f2e9db;
-  --paper: #fbf6ed;
+  --navy: #0e1b36;
+  --navy-deep: #091224;
+  --navy-soft: #1a2d50;
+  --ivory: #faf6ef;
+  --ivory-pure: #fffdf9;
+  --sand: #efe4d2;
+  --sand-warm: #e7d8c0;
   --gold: #d9a349;
-  --rust: #a2472c;
-  --line: rgba(28, 36, 48, 0.17);
+  --gold-deep: #b88228;
+  --gold-soft: #f2d59d;
+  --rust: #9d452a;
+  --ink: #1b2230;
+  --muted: #5c6472;
+  --line: rgba(27, 34, 48, 0.14);
+  --line-light: rgba(255, 255, 255, 0.16);
+
   --serif: 'Playfair Display', Georgia, serif;
-  --sans: 'DM Sans', Arial, sans-serif;
-  --mono: 'DM Mono', monospace;
+  --sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --mono: 'DM Mono', ui-monospace, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 6px 20px rgba(9, 18, 36, 0.06);
+  --shadow-md: 0 18px 44px rgba(9, 18, 36, 0.11);
+  --shadow-lg: 0 28px 64px rgba(9, 18, 36, 0.22);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
