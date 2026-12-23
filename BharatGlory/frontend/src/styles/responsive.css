@@ -1,0 +1,142 @@
+@media (max-width: 1120px) {
+  .destination-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .carousel-slide {
+    flex: 0 0 calc((100% - 24px) / 2);
+  }
+
+  .gallery-masonry {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .package-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .itinerary-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .primary-nav,
+  .header-cta {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .primary-nav.open {
+    display: flex;
+    position: fixed;
+    top: 70px;
+    left: 0;
+    right: 0;
+    padding: 24px clamp(20px, 5vw, 48px) 32px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    background: rgba(9, 18, 36, 0.98);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .primary-nav.open a {
+    padding: 12px 0;
+    font-size: 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    padding-top: 120px;
+  }
+
+  .hero-feature-card {
+    justify-self: start;
+    max-width: 340px;
+  }
+
+  .hero-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .featured-package {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-package-media {
+    min-height: 290px;
+  }
+
+  .trust-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-layout,
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .about-float-card {
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .section-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .destination-grid,
+  .package-grid,
+  .trust-grid,
+  .mission-grid,
+  .featured-columns,
+  .form-grid-2,
+  .itinerary-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .carousel-slide {
+    flex: 0 0 100%;
+  }
+
+  .gallery-masonry {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 240px;
+  }
+
+  .gallery-tile.tall,
+  .gallery-tile.wide {
+    grid-row: span 1;
+    grid-column: span 1;
+  }
+
+  .hero-stats-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+
+  .about-float-card {
+    position: static;
+    margin-top: 14px;
+    max-width: none;
+  }
+}
