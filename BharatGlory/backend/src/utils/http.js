@@ -38,6 +38,29 @@ export async function readJsonBody(req, maxBytes = 32 * 1024) {
     throw new HttpError(415, 'Content-Type must be application/json.')
   }
 
+  if (req.body !== undefined) {
+    if (typeof req.body === 'string') {
+      const trimmed = req.body.trim()
+      if (!trimmed) return {}
+      try {
+        const parsed = JSON.parse(trimmed)
+        if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+          throw new HttpError(400, 'Request body must be a JSON object.')
+        }
+        return parsed
+      } catch (error) {
+        if (error instanceof HttpError) throw error
+        throw new HttpError(400, 'Invalid JSON payload.')
+      }
+    }
+
+    if (req.body && typeof req.body === 'object' && !Array.isArray(req.body)) {
+      return req.body
+    }
+
+    throw new HttpError(400, 'Request body must be a JSON object.')
+  }
+
   return new Promise((resolve, reject) => {
     const chunks = []
     let receivedBytes = 0

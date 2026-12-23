@@ -1,4 +1,5 @@
 import { existsSync, readFileSync } from 'node:fs'
+import os from 'node:os'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -50,7 +51,11 @@ function parseOrigins(value) {
     .filter(Boolean)
 }
 
-const rawDataFile = process.env.DATA_FILE || 'data/enquiries.json'
+const rawDataFile =
+  process.env.DATA_FILE ||
+  (process.env.VERCEL
+    ? path.join(os.tmpdir(), 'bharatglory-enquiries.json')
+    : 'data/enquiries.json')
 
 export const config = {
   port: parseInteger(process.env.PORT, 5000),

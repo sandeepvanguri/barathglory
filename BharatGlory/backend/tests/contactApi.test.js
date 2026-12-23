@@ -72,7 +72,7 @@ describe('BharatGlory Contact API', () => {
       body: JSON.stringify({
         name: 'Aarav Sharma',
         email: 'aarav@example.com',
-        phone: '+91 XXX-XXX-XXXX',
+        phone: '+91 98765 43210',
         month: 'October',
         group: '3–5 travellers',
         journeyType: 'River & ritual',
